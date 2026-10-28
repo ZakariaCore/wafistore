@@ -1,0 +1,76 @@
+{
+  "nodes": [
+    {"id":"g-public","type":"group","x":-900,"y":-400,"width":1400,"height":700,"label":"المتجر العام"},
+    {"id":"g-account","type":"group","x":-900,"y":350,"width":1400,"height":420,"label":"الحساب والمستخدم"},
+    {"id":"g-orders","type":"group","x":560,"y":350,"width":1000,"height":420,"label":"الطلبات"},
+    {"id":"g-checkout","type":"group","x":560,"y":-400,"width":1000,"height":700,"label":"الشراء"},
+    {"id":"g-static","type":"group","x":-900,"y":820,"width":2460,"height":300,"label":"الصفحات الثابتة"},
+    {"id":"g-shared","type":"group","x":-1500,"y":-400,"width":500,"height":1520,"label":"مكونات مشتركة"},
+
+    {"id":"home","type":"file","file":"app/page.tsx","x":-860,"y":-340,"width":300,"height":120,"color":"1"},
+    {"id":"products","type":"file","file":"app/products/page.tsx","x":-520,"y":-340,"width":300,"height":120},
+    {"id":"product-detail","type":"file","file":"app/products/[id]/page.tsx","x":-180,"y":-340,"width":320,"height":120},
+    {"id":"wishlist","type":"file","file":"app/wishlist/page.tsx","x":-860,"y":-150,"width":300,"height":120},
+    {"id":"cart","type":"file","file":"app/cart/page.tsx","x":-520,"y":-150,"width":300,"height":120},
+    {"id":"tracking-public","type":"file","file":"app/tracking/page.tsx","x":-180,"y":-150,"width":320,"height":120},
+
+    {"id":"checkout","type":"file","file":"app/checkout/page.tsx","x":600,"y":-340,"width":300,"height":120,"color":"2"},
+    {"id":"order-confirmation","type":"file","file":"app/order-confirmation/page.tsx","x":940,"y":-340,"width":340,"height":120},
+    {"id":"promo","type":"file","file":"components/promo-code.tsx","x":600,"y":-150,"width":300,"height":120},
+    {"id":"location","type":"file","file":"components/location-picker.tsx","x":940,"y":-150,"width":340,"height":120},
+
+    {"id":"login","type":"file","file":"app/login/page.tsx","x":-860,"y":420,"width":300,"height":120},
+    {"id":"signup","type":"file","file":"app/signup/page.tsx","x":-520,"y":420,"width":300,"height":120},
+    {"id":"profile","type":"file","file":"app/profile/page.tsx","x":-180,"y":420,"width":320,"height":120,"color":"4"},
+    {"id":"auth-service","type":"file","file":"lib/auth-service.ts","x":-860,"y":590,"width":340,"height":110},
+
+    {"id":"orders-list","type":"file","file":"app/orders/page.tsx","x":600,"y":420,"width":300,"height":120,"color":"4"},
+    {"id":"invoice","type":"file","file":"app/orders/[id]/page.tsx","x":940,"y":420,"width":340,"height":120},
+    {"id":"order-tracking","type":"file","file":"app/orders/[id]/tracking/page.tsx","x":600,"y":590,"width":340,"height":110},
+
+    {"id":"faq","type":"file","file":"app/faq/page.tsx","x":-860,"y":850,"width":220,"height":100},
+    {"id":"privacy","type":"file","file":"app/privacy/page.tsx","x":-610,"y":850,"width":220,"height":100},
+    {"id":"terms","type":"file","file":"app/terms/page.tsx","x":-360,"y":850,"width":220,"height":100},
+    {"id":"shipping","type":"file","file":"app/shipping/page.tsx","x":-110,"y":850,"width":220,"height":100},
+    {"id":"returns","type":"file","file":"app/returns/page.tsx","x":140,"y":850,"width":220,"height":100},
+
+    {"id":"store-layout","type":"file","file":"components/store-layout.tsx","x":-1450,"y":-340,"width":400,"height":120,"color":"3"},
+    {"id":"store-context","type":"file","file":"context/store-context.tsx","x":-1450,"y":-150,"width":400,"height":120,"color":"3"},
+    {"id":"supabase-lib","type":"file","file":"lib/supabase.ts","x":-1450,"y":40,"width":400,"height":110},
+    {"id":"supabase-client","type":"file","file":"lib/supabase-client.ts","x":-1450,"y":190,"width":400,"height":110},
+    {"id":"api-config","type":"file","file":"lib/api-config.ts","x":-1450,"y":340,"width":400,"height":110},
+    {"id":"layout","type":"file","file":"app/layout.tsx","x":-1450,"y":490,"width":400,"height":110,"color":"3"},
+    {"id":"toast","type":"file","file":"components/toast-viewer.tsx","x":-1450,"y":640,"width":400,"height":110},
+
+    {"id":"db-note","type":"text","text":"**Supabase**\n- orders / order_items\n- users / customer_addresses\n- product_reviews\n- cart_items / bank_accounts\n- RPC: place_order, confirm_delivery","x":-1450,"y":-1000,"width":500,"height":260,"color":"6"}
+  ],
+  "edges": [
+    {"id":"e1","fromNode":"home","fromSide":"right","toNode":"products","toSide":"left","label":"تسوق"},
+    {"id":"e2","fromNode":"products","fromSide":"right","toNode":"product-detail","toSide":"left","label":"اختيار منتج"},
+    {"id":"e3","fromNode":"product-detail","fromSide":"bottom","toNode":"cart","toSide":"top","label":"أضف للسلة"},
+    {"id":"e4","fromNode":"cart","fromSide":"right","toNode":"checkout","toSide":"left","label":"متابعة"},
+    {"id":"e5","fromNode":"checkout","fromSide":"right","toNode":"order-confirmation","toSide":"left","label":"تأكيد الطلب"},
+    {"id":"e6","fromNode":"checkout","fromSide":"bottom","toNode":"promo","toSide":"top","label":"كود خصم"},
+    {"id":"e7","fromNode":"checkout","fromSide":"bottom","toNode":"location","toSide":"top","label":"موقع التوصيل"},
+    {"id":"e8","fromNode":"checkout","fromSide":"right","toNode":"login","toSide":"left","label":"يتطلب دخول","color":"1"},
+    {"id":"e9","fromNode":"login","fromSide":"right","toNode":"signup","toSide":"left","label":"ليس لديك حساب؟"},
+    {"id":"e10","fromNode":"login","fromSide":"bottom","toNode":"auth-service","toSide":"top","label":"OTP"},
+    {"id":"e11","fromNode":"signup","fromSide":"bottom","toNode":"auth-service","toSide":"top","label":"OTP"},
+    {"id":"e12","fromNode":"profile","fromSide":"right","toNode":"orders-list","toSide":"left","label":"طلباتي"},
+    {"id":"e13","fromNode":"orders-list","fromSide":"right","toNode":"invoice","toSide":"left","label":"فتح طلب"},
+    {"id":"e14","fromNode":"orders-list","fromSide":"bottom","toNode":"order-tracking","toSide":"top","label":"تتبع"},
+    {"id":"e15","fromNode":"invoice","fromSide":"bottom","toNode":"order-confirmation","toSide":"top","label":"تأكيد الاستلام"},
+    {"id":"e16","fromNode":"wishlist","fromSide":"right","toNode":"cart","toSide":"left","label":"نقل للسلة"},
+    {"id":"e17","fromNode":"tracking-public","fromSide":"bottom","toNode":"order-tracking","toSide":"top","label":"مرجع"},
+    {"id":"e18","fromNode":"store-layout","fromSide":"right","toNode":"home","toSide":"left","label":"Header/Footer"},
+    {"id":"e19","fromNode":"store-context","fromSide":"right","toNode":"checkout","toSide":"left","label":"السلة والمستخدم"},
+    {"id":"e20","fromNode":"store-context","fromSide":"right","toNode":"cart","toSide":"left","label":"حالة السلة"},
+    {"id":"e21","fromNode":"supabase-client","fromSide":"right","toNode":"orders-list","toSide":"left","label":"قراءة الطلبات"},
+    {"id":"e22","fromNode":"supabase-lib","fromSide":"right","toNode":"products","toSide":"left","label":"المنتجات والفئات"},
+    {"id":"e23","fromNode":"api-config","fromSide":"right","toNode":"supabase-client","toSide":"left","label":"المفاتيح"},
+    {"id":"e24","fromNode":"layout","fromSide":"right","toNode":"store-layout","toSide":"left","label":"يغلّف الكل"},
+    {"id":"e25","fromNode":"toast","fromSide":"right","toNode":"cart","toSide":"left","label":"إشعار"},
+    {"id":"e26","fromNode":"location","fromSide":"right","toNode":"invoice","toSide":"left","label":"العنوان"},
+    {"id":"e27","fromNode":"profile","fromSide":"bottom","toNode":"auth-service","toSide":"right","label":"تسجيل الخروج"}
+  ]
+}

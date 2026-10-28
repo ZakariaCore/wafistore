@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {"id":"g0","type":"group","x":0,"y":0,"width":420,"height":1600,"label":"المرحلة 0: تنظيف قبل النشر","color":"1"},
+    {"id":"a1","type":"text","text":"- [ ] إغلاق سياسات anon على users بعد اختبار التسجيل","x":40,"y":80,"width":340,"height":110},
+    {"id":"a2","type":"text","text":"- [ ] حذف lib/email-service.ts وإبطال كلمة مرور Gmail","x":40,"y":215,"width":340,"height":110},
+    {"id":"a3","type":"text","text":"- [ ] تدوير مفتاح Google Maps ووضع الجديد في .env.local","x":40,"y":350,"width":340,"height":110},
+    {"id":"a4","type":"text","text":"- [ ] إزالة console.log التشخيصية ودالة التشخيص في lib/supabase.ts","x":40,"y":485,"width":340,"height":110},
+    {"id":"a5","type":"text","text":"- [ ] حذف ToastViewer وأي إشعار يدوي متبقٍ","x":40,"y":620,"width":340,"height":110},
+    {"id":"a6","type":"text","text":"- [ ] حذف app/ui-preview أو حمايته","x":40,"y":755,"width":340,"height":110},
+
+    {"id":"g1","type":"group","x":460,"y":0,"width":420,"height":1600,"label":"المرحلة 1: تحديد الصفحات","color":"2"},
+    {"id":"b1","type":"text","text":"**/tracking**\nتوجيه إلى /orders أو حذف","x":500,"y":80,"width":340,"height":110},
+    {"id":"b2","type":"text","text":"**/orders/[id]/tracking**\nدمج مع /orders/[id]","x":500,"y":215,"width":340,"height":110},
+    {"id":"b3","type":"text","text":"**/wishlist**\nإبقاء أو توجيه إلى المنتجات مع فلتر","x":500,"y":350,"width":340,"height":110},
+    {"id":"b4","type":"text","text":"**/ui-preview**\nحذف (صفحة اختبار)","x":500,"y":485,"width":340,"height":110},
+
+    {"id":"g2","type":"group","x":920,"y":0,"width":420,"height":1600,"label":"المرحلة 2: الوظائف الناقصة","color":"3"},
+    {"id":"c1","type":"text","text":"- [ ] توحيد مصدر عنوان الدفع (selected)","x":960,"y":80,"width":340,"height":110},
+    {"id":"c2","type":"text","text":"- [ ] العنوان المؤقت: خيار الحفظ من الدفع","x":960,"y":215,"width":340,"height":110},
+    {"id":"c3","type":"text","text":"- [ ] الملف الشخصي: حفظ الاسم والهاتف في users","x":960,"y":350,"width":340,"height":110},
+    {"id":"c4","type":"text","text":"- [ ] تفاصيل الطلب: زر تم استلام الطلب وعرض delivered_at","x":960,"y":485,"width":340,"height":110},
+    {"id":"c5","type":"text","text":"- [ ] تأكيد الطلب: قراءة رقم الطلب الحقيقي","x":960,"y":620,"width":340,"height":110},
+    {"id":"c6","type":"text","text":"- [ ] التعليقات: ربط product_reviews وget_product_rating","x":960,"y":755,"width":340,"height":110},
+    {"id":"c7","type":"text","text":"- [ ] تسجيل الدخول والتسجيل بعد تقييد السياسات","x":960,"y":890,"width":340,"height":110},
+
+    {"id":"g3","type":"group","x":1380,"y":0,"width":420,"height":1600,"label":"المرحلة 3: التصميم بـ shadcn","color":"4"},
+    {"id":"d1","type":"text","text":"- [x] الرئيسية","x":1420,"y":80,"width":340,"height":110},
+    {"id":"d2","type":"text","text":"- [x] المنتجات","x":1420,"y":215,"width":340,"height":110},
+    {"id":"d3","type":"text","text":"- [ ] تفاصيل المنتج (لم يُطبَّق بعد)","x":1420,"y":350,"width":340,"height":110},
+    {"id":"d4","type":"text","text":"- [ ] السلة","x":1420,"y":485,"width":340,"height":110},
+    {"id":"d5","type":"text","text":"- [ ] الدفع","x":1420,"y":620,"width":340,"height":110},
+    {"id":"d6","type":"text","text":"- [ ] تسجيل الدخول وإنشاء الحساب","x":1420,"y":755,"width":340,"height":110},
+    {"id":"d7","type":"text","text":"- [ ] الملف الشخصي","x":1420,"y":890,"width":340,"height":110},
+    {"id":"d8","type":"text","text":"- [ ] الطلبات والفاتورة","x":1420,"y":1025,"width":340,"height":110},
+    {"id":"d9","type":"text","text":"- [ ] تأكيد الطلب","x":1420,"y":1160,"width":340,"height":110},
+    {"id":"d10","type":"text","text":"- [ ] الصفحات الثابتة (الشحن، الإرجاع، الخصوصية، الشروط، الأسئلة)","x":1420,"y":1295,"width":340,"height":110},
+
+    {"id":"rules","type":"text","text":"**قواعد التصميم لكل صفحة**\n- حواف دائرية: rounded-full وrounded-3xl\n- El Messiri للعناوين وCairo للنص\n- الألوان عبر hue() و--soft و--deep\n- الإشعارات أسفل اليمين بخلفية زجاجية","x":1380,"y":-260,"width":420,"height":200,"color":"3"},
+
+    {"id":"g4","type":"group","x":1840,"y":0,"width":420,"height":1600,"label":"المرحلة 4: الجوال والأداء","color":"5"},
+    {"id":"e1","type":"text","text":"- [ ] اختبار كل صفحة بعرض 375px والوضع الداكن","x":1880,"y":80,"width":340,"height":110},
+    {"id":"e2","type":"text","text":"- [ ] Skeleton موحد للدفع والملف والفاتورة","x":1880,"y":215,"width":340,"height":110},
+    {"id":"e3","type":"text","text":"- [ ] تحميل Google Maps عند فتح المنتقي فقط","x":1880,"y":350,"width":340,"height":110},
+    {"id":"e4","type":"text","text":"- [ ] loading=\"lazy\" للصور خارج الشاشة","x":1880,"y":485,"width":340,"height":110},
+    {"id":"e5","type":"text","text":"- [ ] npm run build بدون أخطاء","x":1880,"y":620,"width":340,"height":110},
+
+    {"id":"g5","type":"group","x":2300,"y":0,"width":420,"height":1600,"label":"المرحلة 5: الإعداد للعرض والنشر","color":"6"},
+    {"id":"f1","type":"text","text":"- [ ] استبدال الأسماء والتعليقات التجريبية","x":2340,"y":80,"width":340,"height":110},
+    {"id":"f2","type":"text","text":"- [ ] طلبات تجريبية بكل الحالات","x":2340,"y":215,"width":340,"height":110},
+    {"id":"f3","type":"text","text":"- [ ] صورة حقيقية للحساب البنكي","x":2340,"y":350,"width":340,"height":110},
+    {"id":"f4","type":"text","text":"- [ ] نشر على Vercel وإضافة نطاقه لقيود Google Maps","x":2340,"y":485,"width":340,"height":110},
+    {"id":"f5","type":"text","text":"- [ ] سطر في الفوتر: الموقع تجريبي","x":2340,"y":620,"width":340,"height":110},
+
+    {"id":"g6","type":"group","x":2760,"y":0,"width":420,"height":600,"label":"المرحلة 6: لاحقاً (بعد العرض)"},
+    {"id":"h1","type":"text","text":"- [ ] لوحة إدارة Dashboard","x":2800,"y":80,"width":340,"height":110},
+    {"id":"h2","type":"text","text":"- [ ] ترقيم الصفحات من الخادم","x":2800,"y":215,"width":340,"height":110},
+    {"id":"h3","type":"text","text":"- [ ] إدارة موظفي التوصيل (إن لزم)","x":2800,"y":350,"width":340,"height":110}
+  ],
+  "edges": [
+    {"id":"e-0-1","fromNode":"g0","fromSide":"right","toNode":"g1","toSide":"left","label":"ثم"},
+    {"id":"e-1-2","fromNode":"g1","fromSide":"right","toNode":"g2","toSide":"left","label":"ثم"},
+    {"id":"e-2-3","fromNode":"g2","fromSide":"right","toNode":"g3","toSide":"left","label":"ثم"},
+    {"id":"e-3-4","fromNode":"g3","fromSide":"right","toNode":"g4","toSide":"left","label":"ثم"},
+    {"id":"e-4-5","fromNode":"g4","fromSide":"right","toNode":"g5","toSide":"left","label":"ثم"},
+    {"id":"e-5-6","fromNode":"g5","fromSide":"right","toNode":"g6","toSide":"left","label":"لاحقاً"},
+    {"id":"e-rules","fromNode":"rules","fromSide":"bottom","toNode":"g3","toSide":"top","label":"يطبَّق على"}
+  ]
+}

@@ -1,0 +1,9 @@
+@media print {
+  html, body { background: #fff !important; color: #000 !important; }
+  header:not(.invoice-heading), footer, nav, button { display: none !important; }
+  .invoice-page { max-width: none !important; padding: 0 !important; }
+  .invoice-page > div { max-width: none !important; padding: 0 !important; }
+  .invoice-section { break-inside: avoid; background: #fff !important; border-color: #ddd !important; box-shadow: none !important; }
+  .invoice-hero { background-image: none !important; }
+  .invoice-arches { display: none !important; }
+}
